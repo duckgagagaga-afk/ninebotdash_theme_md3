@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "md3_5inch",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.0",
+  "name": "MD3 灵动五寸",
+  "shortTag": "MD3 五寸",
+  "subtitle": "早8晚5深浅切换 · 环内实时挡位 · 原生波浪电量条",
+  "description": "专为九号 5 寸仪表 (848×480) 打造的 Material Design 3 座舱主题：顶部 Native 状态栏恒定纯黑底色，08:00–16:59 自动日间浅色 / 17:00–07:59 自动夜间深色；内嵌 Roboto Flex 超粗车速数字、单胶囊实时挡位、滑动 kW 功率滚轮、Google Sans 单行胎压与 Android SquigglyProgress 等幅波浪电量条。",
+  "author": "@duckgagagaga-afk",
+  "authorUrl": "https://github.com/duckgagagaga-afk",
+  "license": "GPL-3.0-only",
+  "appearance": "dark",
+  "brands": [
+    "ninebot"
+  ],
+  "screens": [
+    "5inch"
+  ],
+  "tags": [
+    "minimal",
+    "navigation"
+  ],
+  "entryFile": "Md3ExpressiveTheme.swift",
+  "entry": "drawMd3ExpressiveTheme",
+  "nitroEntry": null,
+  "preview": "preview.jpg",
+  "assets": [],
+  "capabilities": {
+    "reactive": false,
+    "navigation": true,
+    "mapBackdrop": true,
+    "continuousDynamic": false,
+    "fullScreenMap": false,
+    "requiresNinebotBLE": false,
+    "usesGear": true,
+    "nitroOpaqueTakeover": false,
+    "customWallpaper": false
+  },
+  "mirrors": []
+}
